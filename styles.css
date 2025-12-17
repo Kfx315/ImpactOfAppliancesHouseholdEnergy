@@ -1,0 +1,53 @@
+body {
+    align-items: center;
+    background-color: #add8e6;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    justify-content: flex-start;
+    padding: 3rem;
+}
+
+.landing-page {
+    align-items: flex-start;
+    display: flex;
+    flex-direction: row;
+    gap: 3rem;
+    justify-content: center;
+}
+
+.landing-page-image {
+    height: 40vw;
+    width: 80vw;
+}
+
+.description {
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: 100%;
+}
+
+.project-data {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+}
+
+.bar-graph {
+    width: 40rem;
+}
+
+.bullet-points {
+    align-items: flex-start;
+    display: flex;
+    height: 100%;
+    justify-content: flex-start;
+    line-height: 1.75rem;
+}
+
+li {
+    font-size: 1.25rem;
+}
